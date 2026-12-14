@@ -47,17 +47,17 @@ flowchart TD
         RED_TEAM["Adversarial Red Team (Fuzzing & Property-Based)"]
     end
 
-    RUNNERS["⚙️ Self-Hosted Runners + CPU Local<br/><i>Fuzzing, Stryker/Mutmut, Linter (\$0 SaaS CI)</i>"]
+    RUNNERS["⚙️ Self-Hosted Runners + CPU Local<br/><i>Fuzzing, Stryker/Mutmut, Linter (0 USD SaaS CI)</i>"]
 
-    GERENTE -->|Directivas & Presupuesto| PM
-    PM -->|1. Fase Roja: Órdenes atómicas| TEST_UNIT & TEST_INTEG & TEST_FUNC
-    PM -->|2. Fase Verde: Sin tocar tests| DEV
-    PM -->|3. Ataque Adversarial: Módulos críticos| RED_TEAM
-    RED_TEAM -.->|Bug encontrado -> Nuevo Rojo| DEV
-    TECNICOS -->|Código y Tests| PM
-    PM -->|Push + MR + Disparo de Jobs| RUNNERS
-    RUNNERS -->|Reportes OSS (Verde/Rojo)| PM
-    PM -->|Resumen Ejecutivo listo para merge| GERENTE
+    GERENTE -->|"Directivas y Presupuesto"| PM
+    PM -->|"1. Fase Roja: Órdenes atómicas"| TEST_UNIT & TEST_INTEG & TEST_FUNC
+    PM -->|"2. Fase Verde: Sin tocar tests"| DEV
+    PM -->|"3. Ataque Adversarial: Módulos críticos"| RED_TEAM
+    RED_TEAM -.->|"Bug encontrado - Nuevo Rojo"| DEV
+    TECNICOS -->|"Código y Tests"| PM
+    PM -->|"Push + MR + Disparo de Jobs"| RUNNERS
+    RUNNERS -->|"Reportes OSS (Verde / Rojo)"| PM
+    PM -->|"Resumen Ejecutivo listo para merge"| GERENTE
 ```
 
 ---
