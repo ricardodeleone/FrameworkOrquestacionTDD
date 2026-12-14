@@ -62,6 +62,23 @@ flowchart TD
 
 ---
 
+## ⚡ Quick Start (3 pasos)
+
+```powershell
+# 1. Clonar el framework
+git clone https://github.com/RicardBro/FrameworkOrquestacionTDD.git
+cd FrameworkOrquestacionTDD
+
+# 2. Sincronizar los skills con tu agente de IA preferido
+# Opciones: antigravity | claude | cursor | codex | custom
+.\vigia-sync.ps1 -Agent claude
+
+# 3. Inicializar la estructura .vigia/ y AGENTS.md en tu proyecto
+.\vigia-init.ps1 -TargetDir "C:\ruta\a\tu\proyecto"
+```
+
+---
+
 ## 🚀 Herramientas, Skills y Sincronización
 
 * ⚡ [`vigia-sync.ps1`](./vigia-sync.ps1): Sincroniza `skills/` hacia la carpeta de configuración de tu agente (**Claude Code**, **Cursor**, **Codex**, **Antigravity** o ruta custom) manteniendo este repositorio como **única fuente de verdad**.
