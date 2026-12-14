@@ -66,7 +66,7 @@ flowchart TD
 
 ```powershell
 # 1. Clonar el framework
-git clone https://github.com/RicardBro/FrameworkOrquestacionTDD.git
+git clone https://github.com/ricardodeleone/FrameworkOrquestacionTDD.git
 cd FrameworkOrquestacionTDD
 
 # 2. Sincronizar los skills con tu agente de IA preferido
