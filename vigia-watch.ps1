@@ -1,4 +1,4 @@
-<#
+﻿<#
 .SYNOPSIS
     vigia-watch.ps1 - File Watcher ultra-liviano para orquestación de agentes Vigía.
 .DESCRIPTION
@@ -8,7 +8,7 @@
 .PARAMETER TargetDir
     Ruta raíz del repositorio que contiene la carpeta .vigia/ (por defecto el directorio actual).
 .EXAMPLE
-    .\vigia-watch.ps1 -TargetDir "C:\Users\Ricardo De Leone\Documents\Repositorios\Poke_o_Pana"
+    .\vigia-watch.ps1 -TargetDir "C:\ruta\a\tu\proyecto"
 #>
 
 param(

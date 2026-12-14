@@ -29,10 +29,10 @@ Todo ticket que ingrese al backlog de Jira para ser procesado por el Framework V
 
 ---
 
-## 3. Protocolo de Aprobación por el Gerente (Ricardo)
+## 3. Protocolo de Aprobación por el Tech Lead / Gerente (Humano)
 Ningún ticket puede pasar al estado **En Progreso** sin haber sido redactado o validado bajo este estándar. 
 
-El Orquestador (Antigravity) es responsable de:
+El Orquestador (Agente Orquestador) es responsable de:
 1. Analizar la necesidad de negocio o bug reportado.
 2. Completar la plantilla técnica exhaustiva con todos los campos tipados.
 3. Presentar la especificación al Gerente.

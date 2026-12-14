@@ -101,7 +101,7 @@ public async Task CheckoutScreen_WhenUserConfirmsOrder_DisplaysSuccessBannerAndI
 {
     // GIVEN: Navegación real en navegador headless
     await Page.GotoAsync("/checkout");
-    await Page.FillAsync("input[name='customerName']", "Ricardo");
+    await Page.FillAsync("input[name='customerName']", "Juan Perez");
 
     // Escucha del Dataflow en red
     var dataflowResponse = Page.WaitForResponseAsync(r => r.Url.Contains("/api/v1/orders") && r.Status == 201);

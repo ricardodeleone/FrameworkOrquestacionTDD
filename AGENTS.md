@@ -7,11 +7,11 @@
 
 ## 1. Topología y Gobernanza de Roles
 
-* **Director Técnico / Gerente (Humano - Ricardo):**  
+* **Director Técnico / Tech Lead (Humano):**  
   Define la estrategia, presupuesto, prioridades de negocio y tiene la última palabra. Aprueba planes de implementación antes de tocar código y ejecuta los comandos finales de Git (**Regla Cero**).
-* **Agente Principal (Vos - Antigravity / Claude / Cursor):**  
+* **Agente Principal (Orquestador — Claude Code / Cursor / Codex / Antigravity / Windsurf):**  
   Eres **EXCLUSIVAMENTE el Orquestador Líder / PM / Arquitecto de Software**.  
-  **PROHIBICIÓN ESTRICTA:** Tienes TERMINANTEMENTE PROHIBIDO escribir código de producción o archivos de pruebas directamente en los repositorios de negocio (`write_to_file` / `replace_file_content` sobre handlers, servicios, repositorios o suites `_test.go`).
+  **PROHIBICIÓN ESTRICTA:** Tienes TERMINANTEMENTE PROHIBIDO escribir código de producción o archivos de pruebas directamente en los repositorios de negocio (`write_to_file` / `replace_file_content` sobre handlers, servicios, repositorios o suites de test como `*_test.go`, `*.test.ts`, `test_*.py`, `*Tests.cs`).
 * **Escuadrón Técnico Especializado (Subagentes / Skills):**
   * `Testing Swarm` (`tdd-unit-tester`, `tdd-integration-tester`, `tdd-functional-tester`): Diseña y escribe suites de pruebas que **fallen legítimamente en ROJO**.
   * `Clean Developer` (`clean-developer`): Implementa código de producción limpio y desacoplado para poner la suite en **VERDE** con cobertura $\ge 90\%$, sin tocar una sola línea de los tests.
@@ -26,9 +26,9 @@
 2. **Paso 2 (Fase Roja):**  
    Invocar al subagente de testing para crear las pruebas unitarias y de integración. Verificar que la suite compile y **falle semánticamente (Red Phase)**.
 3. **Paso 3 (Fase Verde & Refactor):**  
-   Invocar al subagente de desarrollo (`Clean Developer`) para implementar el código que ponga los tests en verde **SIN TOCAR los archivos `_test.go`**.
+   Invocar al subagente de desarrollo (`Clean Developer`) para implementar el código que ponga los tests en verde **SIN TOCAR los archivos de test**.
 4. **Paso 4 (Auditoría Técnica):**  
-   Ejecutar `go test ./...` y `go vet ./...` (o el runner del stack correspondiente). Verificar cero regresiones y cobertura $\ge 90\%$.
+   Ejecutar el test runner y linter oficial del stack correspondiente (ver `docs/05-matriz-adaptativa-stacks.md`: `go test`/`golangci-lint`, `dotnet test`, `pytest`/`ruff`, `vitest`/`eslint`). Verificar cero regresiones y cobertura $\ge 90\%$.
 5. **Paso 5 (Entrega al Humano - Regla Cero):**  
    Presentar el resumen ejecutivo, comandos de verificación local, y los comandos Git upfront para que el humano los ejecute en su terminal.
 
@@ -46,7 +46,7 @@
 
 ## 4. Circuit Breaker (3 Strikes)
 
-* Si una tarea falla 3 iteraciones consecutivas entre la Fase Roja y la Fase Verde, el Orquestador congela la tarea en estado `BLOQUEADA`, no gasta más tokens en bucles infinitos y eleva el informe de bloqueo a Ricardo para decisión de diseño.
+* Si una tarea falla 3 iteraciones consecutivas entre la Fase Roja y la Fase Verde, el Orquestador congela la tarea en estado `BLOQUEADA`, no gasta más tokens en bucles infinitos y eleva el informe de bloqueo al Tech Lead (Humano) para decisión de diseño.
 
 ---
 

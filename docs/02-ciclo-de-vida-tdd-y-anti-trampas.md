@@ -19,7 +19,7 @@ stateDiagram-v2
     AuditoriaVerde --> PipelineMR: Aprobada -> Dev hace Commit + Push + MR
     PipelineMR --> CorreccionDev: Pipeline GitLab Rojo
     PipelineMR --> EsperandoMerge: Pipeline GitLab Verde
-    EsperandoMerge --> PipelineDev: Ricardo mergea en GitLab
+    EsperandoMerge --> PipelineDev: Tech Lead mergea en GitLab
     PipelineDev --> CorreccionDev: Pipeline dev rojo (Regresión)
     PipelineDev --> [*]: Pipeline dev verde -> PM avanza a la siguiente tarea
 ```

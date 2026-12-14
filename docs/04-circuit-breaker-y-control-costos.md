@@ -20,13 +20,13 @@ flowchart TD
     RETRY --> RUN
     
     COUNT -- NO (Strike 3) --> TRIP["⛔ CIRCUIT BREAKER ACTIVADO<br/><b>Estado: BLOQUEADA</b><br/>Consumo de tokens = 0"]
-    TRIP --> ALERT["🚨 Alerta en Chat a Ricardo<br/>Detalle del error + Opciones"]
+    TRIP --> ALERT["🚨 Alerta en Chat al Tech Lead<br/>Detalle del error + Opciones"]
 ```
 
 ### Reglas de Disparo:
 1. **Regla de los 3 Strikes:** Cada tarea incluye un contador explícito `intento: N/3`. Si al tercer intento la suite sigue fallando o la cobertura no alcanza el 90%, el agente aborta automáticamente.
 2. **Detección de Oscilación (Efecto Sábana Corta):** Si el agente soluciona un test A pero rompe el test B, y al siguiente intento soluciona B pero rompe A, el sistema aborta de inmediato en el intento 2 sin esperar al tercero.
-3. **Acción:** Pasa el estado a `BLOQUEADA` en `.vigia/estado.md`, detiene cualquier llamada a la API del modelo y notifica a Ricardo.
+3. **Acción:** Pasa el estado a `BLOQUEADA` en `.vigia/estado.md`, detiene cualquier llamada a la API del modelo y notifica al Tech Lead.
 
 ---
 

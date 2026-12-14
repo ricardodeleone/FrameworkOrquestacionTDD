@@ -1,7 +1,7 @@
 # Especificación de Arquitectura de Software
 
 **Proyecto:** [NOMBRE_DEL_PROYECTO]  
-**Aprobado por:** Ricardo (Gerente / Director Técnico)  
+**Aprobado por:** Tech Lead / Gerente (Humano)  
 **Fecha de Aprobación:** [AAAA-MM-DD]  
 **Estado:** VIGENTE — MANDATORIO
 
@@ -52,7 +52,7 @@
 
 ## 5. Decisiones de Implementación del Gerente (Innegociables)
 
-Esta sección contiene las decisiones firmadas por Ricardo. Cualquier cambio requiere escalamiento y nueva aprobación:
+Esta sección contiene las decisiones firmadas por el Tech Lead. Cualquier cambio requiere escalamiento y nueva aprobación:
 
 1. **Decisión 1:** [Describir decisión puntual, ej. "Uso de Dapper exclusivamente como micro-mapper en capa de infraestructura"]
 2. **Decisión 2:** [Describir decisión puntual, ej. "Validación de tokens exclusivamente vía ACL propia sin exponer SDK externo en Core"]

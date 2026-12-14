@@ -14,7 +14,7 @@
 Para acceder al detalle exhaustivo de cada área técnica, consultá los módulos en la carpeta [`docs/`](./docs):
 
 1. 🏛️ [**01. Gobernanza, Topología y Roles**](./docs/01-gobernanza-y-roles.md)  
-   Organigrama del equipo: Gerente (Ricardo) ➔ PM/Arquitecto Líder (Antigravity) ➔ Escuadrón Técnico (Subagentes QA y Dev). Responsabilidades y límites.
+   Organigrama del equipo: Tech Lead / Gerente (Humano) ➔ PM/Arquitecto Líder (Agente Orquestador) ➔ Escuadrón Técnico (Subagentes QA, Dev y Red Team). Responsabilidades y límites.
 2. 🔄 [**02. Ciclo de Vida TDD y Protocolo Anti-Trampas**](./docs/02-ciclo-de-vida-tdd-y-anti-trampas.md)  
    Máquina de estados de la tarea, pirámide de validación de 4 capas (Core, Primer Nivel, Bordes y Mutación), y protocolo *Anti-Bullshit Testing*.
 3. 🛠️ [**03. Escuadrón de Testing y Desarrollador**](./docs/03-escuadron-testing-y-dev.md)  
@@ -36,8 +36,8 @@ Para acceder al detalle exhaustivo de cada área técnica, consultá los módulo
 
 ```mermaid
 flowchart TD
-    GERENTE["👔 Gerente / Director Técnico (Ricardo)<br/><i>Estrategia, alcance, desempate, merge final</i>"]
-    PM["📐 PM & Arquitecto Líder (Antigravity)<br/><i>Jira, división atómica, auditoría, orquestación</i>"]
+    GERENTE["👔 Tech Lead / Gerente (Humano)<br/><i>Estrategia, alcance, desempate, merge final</i>"]
+    PM["📐 PM & Arquitecto Líder (Agente Orquestador)<br/><i>Tickets, división atómica, auditoría, orquestación</i>"]
     
     subgraph TECNICOS ["🛠️ Escuadrón Técnico (Subagentes Aislados)"]
         TEST_UNIT["QA Unitario (Core & Bordes)"]
@@ -64,10 +64,10 @@ flowchart TD
 
 ## 🚀 Herramientas, Skills y Sincronización
 
-* ⚡ [`vigia-sync.ps1`](./vigia-sync.ps1): Sincroniza `skills/` hacia `~/.gemini/config/skills/` manteniendo este repositorio como **única fuente de verdad**.
+* ⚡ [`vigia-sync.ps1`](./vigia-sync.ps1): Sincroniza `skills/` hacia la carpeta de configuración de tu agente (**Claude Code**, **Cursor**, **Codex**, **Antigravity** o ruta custom) manteniendo este repositorio como **única fuente de verdad**.
 * 🛠️ [`vigia-init.ps1`](./vigia-init.ps1) & [`vigia-doctor.ps1`](./vigia-doctor.ps1): Inicializa y valida la estructura `.vigia/` en cualquier proyecto nuevo.
 * 👁️ [`vigia-watch.ps1`](./vigia-watch.ps1): Script de PowerShell con sensor nativo `System.IO.FileSystemWatcher` (0% CPU y 0 tokens en reposo).
-* 🔴 [`skills/tdd-adversarial-tester/`](./skills/tdd-adversarial-tester/SKILL.md): Agente Red Team aislado con Fuzzing (`go test -fuzz`), Property-Based Testing (`rapid`, `fast-check`, `hypothesis`, `FsCheck`) y detección de race conditions.
+* 🔴 [`skills/tdd-adversarial-tester/`](./skills/tdd-adversarial-tester/SKILL.md): Agente Red Team aislado con Fuzzing nativo, Property-Based Testing (`rapid`, `fast-check`, `hypothesis`, `FsCheck`) y detección de race conditions.
 * 📋 [`templates/jira-ticket-template.md`](./templates/jira-ticket-template.md): Plantilla estándar anti-alucinación de grado empresarial para tickets de Jira.
 * 🏛️ [`templates/architecture-template.md`](./templates/architecture-template.md): Plantilla de anclaje de arquitectura obligatoria por repositorio.
 * 📂 [`.vigia-template/`](./.vigia-template): Plantillas base listas para copiar a cualquier repositorio nuevo (`ordenes.md`, `estado.md`, `pipeline.md`, `bitacora.md`).

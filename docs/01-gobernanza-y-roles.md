@@ -8,8 +8,8 @@ Este documento detalla la estructura jerárquica y operativa del equipo de desar
 
 ```mermaid
 flowchart TD
-    GERENTE["👔 Gerente / Director Técnico (Ricardo)<br/><i>Autoridad máxima, negocio, alcance, merge final</i>"]
-    PM["📐 PM & Arquitecto Líder (Antigravity)<br/><i>Jira, descomposición atómica, auditoría, orquestación</i>"]
+    GERENTE["👔 Tech Lead / Gerente (Humano)<br/><i>Autoridad máxima, negocio, alcance, merge final</i>"]
+    PM["📐 PM & Arquitecto Líder (Agente Orquestador)<br/><i>Jira, descomposición atómica, auditoría, orquestación</i>"]
     
     subgraph SWARM ["🛠️ Escuadrón Técnico de Subagentes"]
         subgraph QA ["Escuadrón QA (Testing TDD)"]
@@ -35,12 +35,12 @@ flowchart TD
 
 ## 2. Definición Detallada de Roles
 
-### A. Gerente / Director Técnico (Ricardo)
+### A. Tech Lead / Gerente (Humano)
 * **Responsabilidad:** Visión estratégica, desempate de decisiones de arquitectura o alcance, manejo de credenciales/tokens maestros (`glab`, accesos a repositorios).
 * **Autoridad Exclusiva:** Es el **único** que realiza el Merge a ramas protegidas (`dev`, `main`).
 * **Interacción:** No se involucra en el ida y vuelta de errores de compilación ni loops técnicos; solo recibe reportes ejecutivos con enlaces a MRs listos o alertas de *Circuit Breaker*.
 
-### B. PM & Arquitecto Líder (Antigravity - Sesión Principal)
+### B. PM & Arquitecto Líder (Agente Orquestador)
 * **Responsabilidad:** 
   1. Gestionar el backlog en **Jira** vía MCP (estados *In Progress*, *In Review*, *Done*).
   2. Partir requerimientos complejos en **tareas atómicas** para evitar el *Síndrome de Superman*.

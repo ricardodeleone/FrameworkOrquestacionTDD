@@ -8,7 +8,7 @@ Este documento especifica la división del equipo técnico en subagentes especia
 
 ```mermaid
 flowchart LR
-    PM["PM / Arquitecto<br/>(Antigravity)"]
+    PM["PM / Arquitecto<br/>(Agente Orquestador)"]
     
     subgraph Testing_Swarm ["Escuadrón QA (Testing TDD)"]
         UNIT["QA Unitario"]

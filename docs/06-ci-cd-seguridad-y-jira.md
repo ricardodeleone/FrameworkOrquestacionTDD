@@ -12,11 +12,11 @@ El PM gestiona el ciclo de vida del ticket de Jira de forma automatizada mediant
 flowchart LR
     BACKLOG["Backlog / To Do"] -->|"PM toma la tarea"| IN_PROGRESS["In Progress"]
     IN_PROGRESS -->|"MR Creado + CI Verde"| IN_REVIEW["In Review"]
-    IN_REVIEW -->|"Ricardo mergea en GitLab"| DONE["Done"]
+    IN_REVIEW -->|"Tech Lead mergea en GitLab"| DONE["Done"]
 ```
 
 1. **Al iniciar la tarea:** El PM transiciona el ticket a **`In Progress`**, asocia la rama Git creada (`feat/PROY-12-nombre`) y carga los criterios de aceptación en las notas del issue.
-2. **Al finalizar la tarea:** Al crearse el Merge Request con pipeline verde, el PM transiciona el ticket a **`In Review`** y lo asigna a Ricardo.
+2. **Al finalizar la tarea:** Al crearse el Merge Request con pipeline verde, el PM transiciona el ticket a **`In Review`** y lo asigna al Tech Lead.
 3. **Al confirmar el merge:** El PM transiciona el ticket a **`Done`** y registra el worklog correspondiente.
 
 ---
