@@ -4,6 +4,13 @@ Todos los cambios relevantes de este proyecto se documentan en este archivo sigu
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-15
+
+### Added
+- **Wizard de configuración inicial en `vigia-init.ps1` (`.vigia/config.json`):** En la primera corrida detecta herramientas disponibles (`gh`, `glab`, `graphify`, `engram`, `k6`, stack del repo) y consulta una única vez las preferencias con valores recomendados (incluyendo `tool_mode`: `cli-first`, `hybrid`, `cli-anything`, `mcp-first`), omitiendo herramientas no instaladas para evitar errores.
+- **Flag `-NonInteractive` en `vigia-init.ps1`:** Permite inicializar repositorios sin prompts usando los valores recomendados auto-detectados.
+- **`AGENTS.md`:** Regla de lectura silenciosa de `.vigia/config.json` (y fallback de única vez si falta).
+
 ## [1.2.0] - 2026-12-15
 
 ### Added
