@@ -4,6 +4,9 @@ Todos los cambios relevantes de este proyecto se documentan en este archivo sigu
 
 ## [Unreleased]
 
+### Added
+- **Modo Consejo de Arquitectura (Optativo) y `templates/adr-template.md`:** Guía optativa de 3 lentes (*Contrarian*, *First Principles*, *Executor*) en `skills/vigia-orchestrator/SKILL.md` para mitigar complacencia (*sycophancy*) en decisiones críticas, con criterios explícitos de dónde aporta valor y dónde se desaconseja su uso.
+
 ## [1.1.0] - 2026-12-15
 
 ### Changed
