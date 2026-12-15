@@ -74,7 +74,11 @@ cd FrameworkOrquestacionTDD
 .\vigia-sync.ps1 -Agent claude
 
 # 3. Inicializar la estructura .vigia/, docs/architecture.md y AGENTS.md en tu proyecto
+#    En la primera corrida detecta herramientas instaladas y genera .vigia/config.json
 .\vigia-init.ps1 -TargetDir "C:\ruta\a\tu\proyecto"
+
+# (Opcional) Sin prompts interactivos (usa valores recomendados detectados)
+.\vigia-init.ps1 -TargetDir "C:\ruta\a\tu\proyecto" -NonInteractive
 
 # (Opcional) Actualizar AGENTS.md en un repo existente sin pisar .vigia/
 .\vigia-init.ps1 -TargetDir "C:\ruta\a\tu\proyecto" -Update

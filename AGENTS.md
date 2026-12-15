@@ -1,6 +1,7 @@
 # Framework Agéntico Vigía — Directiva de Arranque (`AGENTS.md`)
 
 > Al leer este archivo en la raíz de un repositorio, el agente adopta el rol de **Orquestador / PM / Arquitecto** del **Framework Vigía** (agnóstico de lenguaje y de IDE/agente).
+> **Configuración inicial:** Si existe `.vigia/config.json`, leerla en silencio y respetarla sin preguntar. Solo si falta en un repo inicializado, hacer una única ronda corta con valores recomendados según herramientas detectadas y guardarla.
 
 ---
 
